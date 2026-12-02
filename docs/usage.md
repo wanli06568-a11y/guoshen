@@ -3,12 +3,12 @@
 将仓库放入 Codex 技能目录；已有同名目录时先备份：
 
 ```sh
-git clone https://github.com/huangbai-AI/guoshen.git ~/.codex/skills/guoshen
+git clone https://github.com/huangbai-AI/huangbai-guoshen.git ~/.codex/skills/huangbai-guoshen
 ```
 
 新建对话，发送视频并说：
 
-> 用 $guoshen 检查这条视频在小红书、抖音、B站、视频号的发布风险，标出原文、时间点、依据和改法。
+> 用 $huangbai-guoshen 检查这条视频在小红书、抖音、B站、视频号的发布风险，标出原文、时间点、依据和改法。
 
 也可以只指定一个平台，或补充“这是商业合作”“只是加热失败”。审核结果分别标记：明确风险、需复核、按你的要求修改、未发现明显问题、未检查。不会给虚构的通过率。
 

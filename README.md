@@ -1,6 +1,6 @@
 <div align="center">
 
-# 过审 · guoshen
+# 过审 · huangbai-guoshen
 
 **视频发布前的风险预检，发布后的案例共建**
 
@@ -21,12 +21,12 @@
 安装到 Codex 技能目录；已有同名目录时请先备份：
 
 ```sh
-git clone https://github.com/huangbai-AI/guoshen.git ~/.codex/skills/guoshen
+git clone https://github.com/huangbai-AI/huangbai-guoshen.git ~/.codex/skills/huangbai-guoshen
 ```
 
 新建对话，发送视频并输入：
 
-> 用 $guoshen 检查这条视频在小红书、抖音、B站、视频号的发布风险，标出原文、时间点、依据和改法。
+> 用 $huangbai-guoshen 检查这条视频在小红书、抖音、B站、视频号的发布风险，标出原文、时间点、依据和改法。
 
 <details>
 <summary>使用准备与检查范围</summary>
@@ -60,14 +60,14 @@ git clone https://github.com/huangbai-AI/guoshen.git ~/.codex/skills/guoshen
 
 ![社区共建：运行技能、平台反馈、匿名回传、自动提交PR、复核入库](docs/illustrations/03-cases.png)
 
-> 这是上次视频的实际平台反馈，请整理成匿名案例，确认后提交到 guoshen。
+> 这是上次视频的实际平台反馈，请整理成匿名案例，确认后提交到 huangbai-guoshen。
 
 <details>
 <summary>查看贡献方式与案例说明</summary>
 
 自动提交需要可用的 GitHub 登录与提交环境。案例内容先确认再公开，不提交私人原片、账号信息、联系方式或未获授权截图。步骤见 [共建指南](docs/community.md)。
 
-也可 [提交案例](https://github.com/huangbai-AI/guoshen/issues/new?template=case.yml) 或 [提议规则修订](https://github.com/huangbai-AI/guoshen/issues/new?template=rule-change.yml)。目前 [案例库](cases/README.md) 提供模拟填写示例，真实记录等待社区贡献；案例入库不会自动修改生效规则。
+也可 [提交案例](https://github.com/huangbai-AI/huangbai-guoshen/issues/new?template=case.yml) 或 [提议规则修订](https://github.com/huangbai-AI/huangbai-guoshen/issues/new?template=rule-change.yml)。目前 [案例库](cases/README.md) 提供模拟填写示例，真实记录等待社区贡献；案例入库不会自动修改生效规则。
 
 [贡献指南](.github/CONTRIBUTING.md) · [开发验证](docs/development.md) · [仓库结构](docs/README.md)
 
